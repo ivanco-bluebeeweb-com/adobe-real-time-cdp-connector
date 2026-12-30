@@ -25,3 +25,10 @@ async def health_check(ctx) -> dict:
         "healthy": True,
         "detail": f"{count} Adobe Real-Time CDP connection(s) configured." if count else "Not connected yet."
     }
+
+# Declared secrets (SDK 6.21.0 manifest parity)
+ext.secret(
+    name='adobe_real_time_cdp_connector_connections',
+    description='Stored encrypted connections and credentials for adobe-real-time-cdp-connector',
+    required=False,
+)
